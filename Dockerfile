@@ -1,1 +1,1 @@
-FROM vs69/mltb:latest
+FROM docker.io//mltb:latest
